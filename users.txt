@@ -1,0 +1,7 @@
+faculty,krishsharma23oct@gmail.com,123456,Krish
+faculty,khushichoudhary7799@gmail.com,12345,Khushi
+faculty,krriyadav27@gmail.com,krri12@,Krritika
+faculty,raj069395@gmail.com,kunal12@,Kunal
+faculty,singhgursimar193@gmail.com,simar12@,Gursimar
+admin,krishsharma23oct@gmail.com,12345,Krish
+
